@@ -1,4 +1,4 @@
-# Atividade Avaliativa II – Prática
+# Recuperação Atividade Avaliativa II – Prática
 
 - **Curso** — Desenvolvimento de Sistemas
 - **Unidade Curricular** — Programação de Aplicativos
