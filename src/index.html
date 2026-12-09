@@ -23,14 +23,17 @@
                 <div class="campos">
                     <label class="campo-inteiro">Empresa
                         <input name="empresa" type="text" placeholder="Ex.: Cerâmica Vale Azul" required>
+                        <input id="empresa">
                     </label>
 
                     <label>Cidade
                         <input name="cidade" type="text" placeholder="Ex.: Tijucas" required>
+                        <input id="cidade">
                     </label>
 
                     <label>Área
-                        <select name="area" required>
+                        <select for="area">Área</select>
+                        <select id="area">
                             <option value="">Selecione</option>
                             <option>Automação</option>
                             <option>Logística</option>
@@ -40,18 +43,22 @@
 
                     <label>Turma
                         <input name="turma" type="text" placeholder="Ex.: DS 2026" required>
+                        <input id="turma" type="text">
                     </label>
 
                     <label>Professor responsável
                         <input name="responsavel" type="text" placeholder="Ex.: Ana Ribeiro" required>
+                        <input id="responsavel" type="text">
                     </label>
 
                     <label>Data da visita
                         <input name="data" type="date" required>
+                        <input id="data" type="date">
                     </label>
 
                     <label>Horário de saída
                         <input name="horario" type="time" required>
+                        <input id="horario" type="number" min="1" step="1">
                     </label>
 
                     <label class="campo-inteiro">Número de vagas
